@@ -1,0 +1,7 @@
+{
+  "version": "1.3.9",
+  "url": "https://github.com/changjun-zheng/SnapFill-release/releases/latest",
+  "zip_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.0/SnapFill-update-1.3.0.zip",
+  "notes": "自测用假版本（内容与 1.3.0 相同），验证一键更新链路。",
+  "zip_sha256": "D860DCE8D987D8A45423E50738A6EEAA24D44579AC54652B558845DE4648E555"
+}
