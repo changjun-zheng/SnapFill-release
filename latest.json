@@ -1,5 +1,5 @@
 {
-  "version": "1.2.7",
+  "version": "1.2.8",
   "url": "https://github.com/changjun-zheng/SnapFill-release/releases/latest",
   "notes": "v1.2.7：检查更新改为多条线路并发（GitHub 直连 + 镜像），一条连不上自动换，最坏 10 秒出结果；退出确认框在任务进行中/已排自动开抢时提示后果。\nv1.2.6：检查更新按钮移到页面顶部右侧。\n更新方式：解压覆盖 SnapFill.exe 和 _internal，账号数据在 %APPDATA%\\SnapFill，不会丢。",
   "zip_sha256": "AACBB2AE92685BC2FF6DEAECB1E6BFF4F781F9404ED74AA767BF5164B1DAC047",
