@@ -1,0 +1,8 @@
+{
+  "version": "1.2.5",
+  "url": "https://github.com/changjun-zheng/SnapFill-release/releases/latest",
+  "notes": "v1.2.5：内置更新地址，检查更新按钮开箱可用；新增导出诊断包，出问题一键发日志（不含登录凭据）。\nv1.2.1 起为文件夹版，更新时解压覆盖 SnapFill.exe 和 _internal 即可，账号数据不会丢。",
+  "zip_sha256": "326ADB276AFD2E118A8A14EED43E2D1ACA5E217158C2E57B7087E7C944C35E76",
+  "zip_size": 53845287,
+  "published_at": "2026-12-04"
+}
