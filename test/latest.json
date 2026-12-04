@@ -2,8 +2,9 @@
   "version": "1.3.9",
   "url": "https://github.com/changjun-zheng/SnapFill-release/releases/latest",
   "zip_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.1/SnapFill-update-1.3.1.zip",
-  "zip_sha256": "7CC5C49853D0D0721990A8C0C69AC8A74F11B17101E6B60DE01D9887B9114E8F",
+  "zip_sha256": "0ADE328E478169297097F6809BFC275275686A2E4139A216C4D51164568249A1",
   "light_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.1/SnapFill-update-light-1.3.1.zip",
-  "light_sha256": "5A9A38BE5B8FEB4F03AD7564C39F35B0A6364DF40F91708E4024FBBF19E0B7AC",
-  "notes": "自测用假版本 1.3.9（实际装的是 1.3.1），验证一键更新链路。"
+  "light_sha256": "99D72CC3F79DECE87ED876E2B22943E2D44DA20051211F79494EE519F108816D",
+  "notes": "自测用假版本（实际装 1.3.1），验证一键更新链路。",
+  "published_at": "2026-12-04"
 }
