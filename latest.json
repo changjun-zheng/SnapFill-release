@@ -1,10 +1,10 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "url": "https://github.com/changjun-zheng/SnapFill-release/releases/latest",
-  "zip_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.1/SnapFill-update-1.3.1.zip",
-  "zip_sha256": "D0E5B7D35886F8CBD874CB47E0A5526125595FF65F17DA90BADFF222FFD28C33",
-  "light_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.1/SnapFill-update-light-1.3.1.zip",
-  "light_sha256": "A5C689547BBBD86BC2B411502F8BB13FBF60108B871DB05D75F21B76408A3E62",
-  "notes": "v1.3.1：一键更新默认用轻量包（约 5 MB，只换程序本体和网页资源）；下载前测速挑最快线路，分段并发并自动重试。\nv1.3.0：检查更新 → 立即更新，自动下载、校验、替换并重启。",
+  "zip_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.2/SnapFill-update-1.3.2.zip",
+  "zip_sha256": "8510C9E3E3618B7D18F6D9B5D47FD898AB3D4EA240300E5AB61FB85811628290",
+  "light_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.2/SnapFill-update-light-1.3.2.zip",
+  "light_sha256": "7C31B839B563ED2F42CB35E44DADF7F6A72B66196F4659B4A0DBB6739040EBCA",
+  "notes": "v1.3.2：一键更新用轻量包（约 5 MB，只换程序本体和网页资源），下载前测速挑最快线路、分段并发并自动重试。\nv1.3.0：检查更新 → 立即更新，自动下载、校验、替换、重启。",
   "published_at": "2026-12-04"
 }
