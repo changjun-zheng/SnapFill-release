@@ -1,10 +1,10 @@
 {
-  "version": "1.3.3",
+  "version": "1.3.4",
   "url": "https://github.com/changjun-zheng/SnapFill-release/releases/latest",
-  "zip_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.3/SnapFill-update-1.3.3.zip",
-  "zip_sha256": "4CA977B8FD23489D9A1ADABC26C21BB6CA0021D7E995C40B55F1CC793166F0ED",
-  "light_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.3/SnapFill-update-light-1.3.3.zip",
-  "light_sha256": "468A1D1379A1D0AB11A55036058559202523B61D5F882C3B059EE074B61328B1",
-  "notes": "v1.3.3：一键更新用轻量包（约 5 MB，只换程序本体和网页资源），测速选线路、分段并发、自动重试。\nv1.3.0：检查更新 → 立即更新，自动下载、校验、替换、重启。",
-  "published_at": "2026-12-04"
+  "zip_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.4/SnapFill-update-1.3.4.zip",
+  "zip_sha256": "664574671D7B71BD2A71839CB0795ADAB3DFFE6FBFB6698D8725A2D14DB8C169",
+  "light_url": "https://github.com/changjun-zheng/SnapFill-release/releases/download/v1.3.4/SnapFill-update-light-1.3.4.zip",
+  "light_sha256": "98AB4FCE66CF44D618EDE9CA9970976E72ED9CCCB6D41CA1670F6408E266BCB2",
+  "notes": "v1.3.4：修复“排好自动开抢后再改目标条数不生效”——现在改目标/并发/填写内容会同步到已排定的任务；改了开抢时间则按新时间重排。",
+  "published_at": "2026-12-05"
 }
